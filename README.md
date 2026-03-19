@@ -1,0 +1,1 @@
+# Mening birinchi Kali loyiham
